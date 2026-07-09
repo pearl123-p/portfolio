@@ -1,0 +1,29 @@
+.contact{
+    padding:60px;
+    text-align:center;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.contact-card{
+    width:250px;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.4);
+}
+
+.contact-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
